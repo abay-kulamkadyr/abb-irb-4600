@@ -113,5 +113,5 @@ Parameters used in the code (metres, see report Table 1):
 | d | wrist centre → tool point | 0.13494 |
 
 ## Contributors
-- @wizkio
-- @abay-kulamkadyr
+- [@wizkio](https://github.com/wizkio)
+- [@abay-kulamkadyr](https://github.com/abay-kulamkadyr)
