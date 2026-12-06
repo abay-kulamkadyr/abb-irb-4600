@@ -112,6 +112,6 @@ Parameters used in the code (metres, see report Table 1):
 | a8 | x of joint 5 axis (wrist centre) | 1.445 |
 | d | wrist centre → tool point | 0.13494 |
 
-## Authors
-
-Sungkar Bolat, Abay Kulamkadyr
+## Contributors
+- @wizkio
+- @abay-kulamkadyr
